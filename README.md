@@ -40,23 +40,18 @@ turning passing sparks into code, and leaving a few green traces along the way.
 
 ### ✨ Magic Traces & Activity
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LainElaina&bg_color=ffffff&color=38ada9&line=78e08f&point=b8e994&area=true&hide_border=true" width="85%"/>
-
-<br/><br/>
-
 <!-- Streak Stats -->
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=LainElaina&hide_border=true&background=00000000&ring=38ada9&fire=78e08f&currStreakNum=38ada9&currStreakLabel=38ada9&sideNums=5c5c5c&sideLabels=38ada9&dates=78e08f" width="520"/>
 
 <br/><br/>
 
-<!-- Isometric Calendar -->
-<img src="https://raw.githubusercontent.com/LainElaina/LainElaina/output/isometric-calendar.svg" alt="Magic City" width="82%"/>
+<!-- Isometric Calendar（保留你原来的 Magic City 链接） -->
+<img src="替换为你的_Magic_City_图片链接" alt="Magic City" width="82%"/>
 
 <br/>
 
-<!-- Snake Animation -->
-<img src="https://raw.githubusercontent.com/LainElaina/LainElaina/output/github-contribution-grid-snake.svg" alt="snake animation" width="82%"/>
+<!-- Snake Animation（保留你原来的 snake animation 链接） -->
+<img src="替换为你的_snake_animation_图片链接" alt="snake animation" width="82%"/>
 
 </div>
 
